@@ -1,0 +1,100 @@
+{
+  "ring.fire": {
+    "subtitle": "subtitles.orbit_bands.ring.fire",
+    "sounds": [
+      "orbit_bands:ring_fire1",
+      "orbit_bands:ring_fire2"
+    ]
+  },
+  "ring.hit": {
+    "subtitle": "subtitles.orbit_bands.ring.hit",
+    "sounds": [
+      "orbit_bands:ring_hit1",
+      "orbit_bands:ring_hit2"
+    ]
+  },
+  "ring.fly": {
+    "subtitle": "subtitles.orbit_bands.ring.fly",
+    "sounds": [
+      "orbit_bands:ring_fly1"
+    ]
+  },
+  "ring.return": {
+    "subtitle": "subtitles.orbit_bands.ring.return",
+    "sounds": [
+      "orbit_bands:ring_return1"
+    ]
+  },
+  "whip.crack": {
+    "subtitle": "subtitles.orbit_bands.whip.crack",
+    "sounds": [
+      "orbit_bands:whip_crack1"
+    ]
+  },
+  "whip.latch": {
+    "subtitle": "subtitles.orbit_bands.whip.latch",
+    "sounds": [
+      "orbit_bands:whip_latch1"
+    ]
+  },
+  "grapple.zip": {
+    "subtitle": "subtitles.orbit_bands.grapple.zip",
+    "sounds": [
+      "orbit_bands:grapple_zip1"
+    ]
+  },
+  "air_step": {
+    "subtitle": "subtitles.orbit_bands.air_step",
+    "sounds": [
+      "orbit_bands:air_step1"
+    ]
+  },
+  "guard.hum": {
+    "subtitle": "subtitles.orbit_bands.guard.hum",
+    "sounds": [
+      "orbit_bands:guard_hum1"
+    ]
+  },
+  "guard.deflect": {
+    "subtitle": "subtitles.orbit_bands.guard.deflect",
+    "sounds": [
+      "orbit_bands:guard_deflect1"
+    ]
+  },
+  "guard.block": {
+    "subtitle": "subtitles.orbit_bands.guard.block",
+    "sounds": [
+      "orbit_bands:guard_block1"
+    ]
+  },
+  "form.switch": {
+    "subtitle": "subtitles.orbit_bands.form.switch",
+    "sounds": [
+      "orbit_bands:form_switch1"
+    ]
+  },
+  "tint.switch": {
+    "subtitle": "subtitles.orbit_bands.tint.switch",
+    "sounds": [
+      "orbit_bands:tint_switch1"
+    ]
+  },
+  "volley.charge": {
+    "subtitle": "subtitles.orbit_bands.volley.charge",
+    "sounds": [
+      "orbit_bands:volley_charge1"
+    ]
+  },
+  "volley.fire": {
+    "subtitle": "subtitles.orbit_bands.volley.fire",
+    "sounds": [
+      "orbit_bands:volley_fire1"
+    ]
+  },
+  "shockwave": {
+    "subtitle": "subtitles.orbit_bands.shockwave",
+    "sounds": [
+      "orbit_bands:shockwave1"
+    ]
+  }
+}

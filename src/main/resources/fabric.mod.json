@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "orbit_bands",
+  "version": "${version}",
+  "name": "Orbit Bands",
+  "description": "손목에 감기고 몸 주위를 떠도는 열 개의 궤도 고리. 연사·채찍·그래플·공중 발판·회전 방어·일제 사격. Create 가공 레시피 연동.",
+  "authors": ["orbit_bands"],
+  "license": "MIT",
+  "icon": "assets/orbit_bands/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.orbitbands.OrbitBandsMod"],
+    "client": ["net.orbitbands.client.OrbitBandsClient"]
+  },
+  "mixins": [
+    "orbit_bands.mixins.json",
+    {"config": "orbit_bands.client.mixins.json", "environment": "client"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "create": "*"
+  }
+}

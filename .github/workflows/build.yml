@@ -1,0 +1,39 @@
+name: build
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v3
+      - name: Build
+        run: chmod +x gradlew && ./gradlew build --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: orbit_bands
+          path: build/libs/*.jar
+      # 릴리스를 게시하면(또는 v 태그를 올리면) 그 릴리스에 jar 를 붙인다 (-sources 제외)
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Orbit Bands ${{ github.ref_name }}
+          body_path: RELEASE_NOTES.md
+          files: |
+            build/libs/orbit_bands-*[0-9].jar
